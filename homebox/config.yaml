@@ -4,7 +4,7 @@ version: test
 image: "ghcr.io/hassio-addons/homebox:6a0d301"
 slug: homebox
 description: Inventory and organization system for the things in your home
-url: https://github.com/hassio-addons/app-homebox
+url: https://github.com/chubbytacois/app-homebox
 ingress: true
 ingress_port: 1337
 ingress_stream: true
