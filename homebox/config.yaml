@@ -1,6 +1,6 @@
 ---
 name: Homebox Test
-version: test
+version: 1.0
 image: "ghcr.io/hassio-addons/homebox:6a0d301"
 slug: homebox
 description: Inventory and organization system for the things in your home
