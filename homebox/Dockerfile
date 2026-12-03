@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base:21.1.1
+ARG BUILD_FROM=ghcr.io/hassio-addons/base:21.0.5
 ARG HOMEBOX_VERSION="0.26.2"
 
 # Homebox's frontend is a Nuxt application that the backend serves out of its
@@ -11,7 +11,7 @@ ARG HOMEBOX_VERSION="0.26.2"
 # hadolint ignore=DL3029
 FROM --platform=${BUILDPLATFORM} node:24 AS frontend
 ARG HOMEBOX_VERSION
-ARG PNPM_VERSION="12.25.1"
+ARG PNPM_VERSION="12.4.1"
 
 ENV \
     NUXT_TELEMETRY_DISABLED=1
@@ -89,10 +89,10 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 RUN \
     apk add --no-cache \
         libavif=1.4.1-r0 \
-        libheif=1.23.7-r0 \
+        libheif=1.23.0-r0 \
         libjxl=0.11.2-r1 \
         libwebp=1.6.0-r0 \
-        nginx=1.30.8-r1 \
+        nginx=1.30.4-r1 \
     \
     && rm -f -r \
         /etc/nginx \
